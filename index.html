@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Portfolio</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="logo">MY PORTFOLIO</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#blog">Blog</a>
+    <a href="#contact">Contact</a>
+    <a class="btn" href="assets/resume.pdf" download>Download Resume</a>
+  </nav>
+</header>
+
+<main>
+  <section id="home" class="hero">
+    <canvas id="retroCanvas"></canvas>
+    <div class="hero-content">
+      <img src="assets/avatar.png" alt="avatar" class="avatar"/>
+      <h1>Hi, I’m <span class="glow">Jamer Alim</span></h1>
+      <p>Creative developer building retro-style interactive experiences — HTML/CSS/JS.</p>
+      <a class="cta" href="#projects">View Projects</a>
+    </div>
+  </section>
+
+  <section id="about" class="panel">
+    <h2>About</h2>
+    <p>Short bio: I design and code small interactive apps and portfolio sites with a vintage pixel aesthetic. Passionate about performance and playful UX.</p>
+    <ul class="links">
+      <li><strong>Location:</strong> Online</li>
+      <li><strong>Email:</strong> starstary05@gmail.com</li>
+      <li><strong>GitHub:</strong> <a href="#" target="_blank">https://github.com/jameralim9-eng</a></li>
+    </ul>
+  </section>
+
+  <section id="projects" class="panel">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <!-- 6 sample projects -->
+      <div class="proj" data-index="1"><img src="assets/project1.png" alt=""><h3>Astro Runner</h3><p>Endless runner demo with pixel physics.</p></div>
+      <div class="proj" data-index="2"><img src="assets/project2.png" alt=""><h3>Pong Remix</h3><p>Retro Pong with power-ups and local multiplayer.</p></div>
+      <div class="proj" data-index="3"><img src="assets/project3.png" alt=""><h3>Pixel Shop</h3><p>Mock e-commerce UI in pixel-art style.</p></div>
+      <div class="proj" data-index="4"><img src="assets/project4.png" alt=""><h3>Synth Lab</h3><p>Browser synth with chiptune effects.</p></div>
+      <div class="proj" data-index="5"><img src="assets/project5.png" alt=""><h3>MapQuest</h3><p>Mini interactive map with retro tiles.</p></div>
+      <div class="proj" data-index="6"><img src="assets/project6.png" alt=""><h3>AI NPC</h3><p>Demo of simple NPC AI in JS.</p></div>
+    </div>
+    <div id="projModal" class="modal hidden">
+      <div class="modal-inner">
+        <button id="closeModal">Close</button>
+        <div id="modalContent"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="blog" class="panel">
+    <h2>Blog (coming soon)</h2>
+    <p>Placeholder — add posts or link to external blog.</p>
+  </section>
+
+  <section id="contact" class="panel">
+    <h2>Contact</h2>
+    <p>Send a message — powered by Formspree. Follow README steps to activate.</p>
+    <form id="contactForm">
+      <label>
+        Name
+        <input type="text" name="name" required />
+      </label>
+      <label>
+        Email
+        <input type="email" name="replyto" required />
+      </label>
+      <label>
+        Message
+        <textarea name="message" rows="6" required></textarea>
+      </label>
+      <input type="hidden" name="_subject" value="Portfolio contact from site" />
+      <button type="submit" class="btn">Send</button>
+      <div id="formStatus" class="status"></div>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <small>© <span id="year"></span> Pixel Dev — built with retro vibes</small>
+  </footer>
+</main>
+
+<script src="js/main.js"></script>
+</body>
+</html>
